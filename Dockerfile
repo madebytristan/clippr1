@@ -36,7 +36,6 @@ RUN apt-get update && apt-get install -y \
 WORKDIR /app
 
 ENV NODE_ENV=production
-ENV PORT=3000
 ENV HOSTNAME=0.0.0.0
 
 # Copy built app
@@ -49,4 +48,4 @@ RUN mkdir -p /tmp/clippr && chmod 777 /tmp/clippr
 
 EXPOSE 3000
 
-CMD ["node", "server.js"]
+CMD ["sh", "-c", "node server.js"]
